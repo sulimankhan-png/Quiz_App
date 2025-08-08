@@ -1,0 +1,45 @@
+.container{
+    background-color: rgb(10, 26, 26);
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    width: 250px;
+    border: 2px solid rgb(78, 51, 51);
+    border-radius: 10px;
+}
+.container button{
+    margin-left: 70px;
+    background-color: #553f9a;
+    border:2px solid rgba(168, 127, 127, 0.801);
+    border-radius: 4px;
+    color: #fff;
+    width: 100px;
+    height: 33px;
+}
+.container p{
+    margin-left: 40px;
+    margin-top: 1px;
+}
+
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 30px;
+    padding-left: 15px;
+    border: 1px solid #686868;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.container h2{
+    margin-left: 60px;
+    color: rgba(231, 191, 11, 0.795);
+    /* background-color: aqua; */
+}
+.container .corret{
+    background-color: rgb(121, 226, 226);
+}
+.container .wrong{
+    background-color: rgb(202, 89, 89);
+}
